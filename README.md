@@ -13,19 +13,17 @@ This project implements a fraud detection system using the [Credit Card Fraud De
 - Optimize model performance for fraud detection
 - Minimize false negatives while controlling false positives
 
-## Dataset Information
+## Features
 
-- **Total Transactions:** 284,807
-- **Fraudulent Transactions:** 492 (0.172%)
-- **Legitimate Transactions:** 284,315 (99.828%)
-- **Features:** 30 (Time, Amount, and V1-V28 PCA components)
-- **Target Variable:** Class (0 = Legitimate, 1 = Fraud)
+- Detects fraud transactions
+- Handles imbalanced dataset using undersampling
+- Performs full data exploration and visualization
+- Preprocessing with feature scaling
+- Compares Logistic Regression & Random Forest models
+- Evaluates models using Precision, Recall, F1-score, ROC-AUC
+- Optimizes classification threshold for better fraud detection
+- Saves trained model for future deployment
 
-### Features
-- **Time:** Seconds elapsed between this transaction and the first transaction
-- **V1-V28:** Principal Component Analysis (PCA) transformed features (anonymized for confidentiality)
-- **Amount:** Transaction amount
-- **Class:** Target variable (0 = legitimate, 1 = fraud)
 
 ## Technologies Used
 
@@ -37,10 +35,9 @@ This project implements a fraud detection system using the [Credit Card Fraud De
 
 ## Installation
 
-1. Clone this repository:
+1. Python version:
 ```bash
-git clone https://github.com/youfoundmaya/credit-card-fraud-detection.git
-cd credit-card-fraud-detection
+Python 3.9 or above required
 ```
 
 2. Install required packages:
@@ -52,10 +49,12 @@ pip install numpy pandas matplotlib seaborn scikit-learn
 
 ## Usage
 
-Open the Jupyter notebook:
+Start Jupyter Notebook:
+Open
 ```bash
 jupyter notebook fraud_detection.ipynb
 ```
+Run the cells step-by-step to preprocess data, train the models, and view results.
 
 ## Project Structure
 
